@@ -30,4 +30,4 @@ Proyecto desarrollado para la materia de Desarrollo de Sistemas Informáticos.
 - Git & GitHub para control de versiones
 
 ### 👨‍💻 Autor
-Jorge Zambrano — UTM, Desarrollo de Sistemas Informáticos
+IVAN MOREIRA — UTM, Desarrollo de Sistemas Informáticos
